@@ -3637,13 +3637,13 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141386.m3u
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141385.m3u8
 #EXTINF:-1 tvg-id="1141384" tvg-name="LIVE EVENT 34 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 34 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141384.m3u8
-#EXTINF:-1 tvg-id="181569" tvg-name="UFC event 00 : ZFN 05: INSU VS PEREIRA (KOREAN) start:2026-12-19 10:55:00 stop:2026-12-19 16:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 00 : ZFN 05: INSU VS PEREIRA (KOREAN) start:2026-12-19 10:55:00 stop:2026-12-19 16:00:00
+#EXTINF:-1 tvg-id="181569" tvg-name="UFC event 00 | APFC: IFL 6 MUMBAI VS CHENNAI start:2026-12-30 16:25:00 stop:2026-12-30 21:30:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 00 | APFC: IFL 6 MUMBAI VS CHENNAI start:2026-12-30 16:25:00 stop:2026-12-30 21:30:00
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/181569.m3u8
-#EXTINF:-1 tvg-id="181568" tvg-name="UFC event 01 : CAGE FURY FC 163 start:2026-12-20 02:55:00 stop:2026-12-20 08:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 01 : CAGE FURY FC 163 start:2026-12-20 02:55:00 stop:2026-12-20 08:00:00
+#EXTINF:-1 tvg-id="181568" tvg-name="UFC event 01 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 01 :
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/181568.m3u8
-#EXTINF:-1 tvg-id="181567" tvg-name="UFC event 02 : ZFN 05: INSU VS PEREIRA (ENGLISH DUBBING) start:2026-12-19 10:55:00 stop:2026-12-19 16:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 02 : ZFN 05: INSU VS PEREIRA (ENGLISH DUBBING) start:2026-12-19 10:55:00 stop:2026-12-19 16:00:00
+#EXTINF:-1 tvg-id="181567" tvg-name="UFC event 02 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 02 :
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/181567.m3u8
-#EXTINF:-1 tvg-id="1141607" tvg-name="UFC event 03 : PANCRASE 369 start:2026-12-20 05:25:00 stop:2026-12-20 10:30:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 03 : PANCRASE 369 start:2026-12-20 05:25:00 stop:2026-12-20 10:30:00
+#EXTINF:-1 tvg-id="1141607" tvg-name="UFC event 03 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event 03 :
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141607.m3u8
 #EXTINF:-1 tvg-id="1141606" tvg-name="UFC 04 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 04 :
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141606.m3u8
@@ -20999,23 +20999,23 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1365358.m3u
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1365359.m3u8
 #EXTINF:-1 tvg-id="1365360" tvg-name="USA┃ NBA LEAGUE PASS 15" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA LEAGUE PASS",USA┃ NBA LEAGUE PASS 15
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1365360.m3u8
-#EXTINF:-1 tvg-id="1118739" tvg-name="Atlanta Hawks vs Chicago Bulls @ Dec 29 7:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Atlanta Hawks vs Chicago Bulls @ Dec 29 7:00 PM :NBA  01
+#EXTINF:-1 tvg-id="1118739" tvg-name="Detroit Pistons vs New Orleans Pelicans @ Dec 30 7:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Detroit Pistons vs New Orleans Pelicans @ Dec 30 7:00 PM :NBA  01
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118739.m3u8
-#EXTINF:-1 tvg-id="1118740" tvg-name="Charlotte Hornets vs Orlando Magic @ Dec 29 7:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Charlotte Hornets vs Orlando Magic @ Dec 29 7:00 PM :NBA  02
+#EXTINF:-1 tvg-id="1118740" tvg-name="Toronto Raptors vs Washington Wizards @ Dec 30 7:30 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Toronto Raptors vs Washington Wizards @ Dec 30 7:30 PM :NBA  02
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118740.m3u8
-#EXTINF:-1 tvg-id="1118741" tvg-name="Indiana Pacers vs LA Clippers @ Dec 29 7:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Indiana Pacers vs LA Clippers @ Dec 29 7:00 PM :NBA  03
+#EXTINF:-1 tvg-id="1118741" tvg-name="Chicago Bulls vs Boston Celtics @ Dec 30 8:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Chicago Bulls vs Boston Celtics @ Dec 30 8:00 PM :NBA  03
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118741.m3u8
-#EXTINF:-1 tvg-id="1118742" tvg-name="Dallas Mavericks vs Miami Heat @ Dec 29 8:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Dallas Mavericks vs Miami Heat @ Dec 29 8:00 PM :NBA  04
+#EXTINF:-1 tvg-id="1118742" tvg-name="Phoenix Suns vs Philadelphia 76ers @ Dec 30 9:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Phoenix Suns vs Philadelphia 76ers @ Dec 30 9:00 PM :NBA  04
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118742.m3u8
-#EXTINF:-1 tvg-id="1118743" tvg-name="Memphis Grizzlies vs San Antonio Spurs @ Dec 29 8:00 PM :NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Memphis Grizzlies vs San Antonio Spurs @ Dec 29 8:00 PM :NBA  05
+#EXTINF:-1 tvg-id="1118743" tvg-name="Utah Jazz vs New York Knicks @ Dec 30 9:00 PM :NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Utah Jazz vs New York Knicks @ Dec 30 9:00 PM :NBA  05
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118743.m3u8
-#EXTINF:-1 tvg-id="1118744" tvg-name="Oklahoma City Thunder vs Milwaukee Bucks @ Dec 29 8:00 PM :NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Oklahoma City Thunder vs Milwaukee Bucks @ Dec 29 8:00 PM :NBA  06
+#EXTINF:-1 tvg-id="1118744" tvg-name="Golden State Warriors vs Houston Rockets @ Dec 30 10:00 PM :NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Golden State Warriors vs Houston Rockets @ Dec 30 10:00 PM :NBA  06
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118744.m3u8
-#EXTINF:-1 tvg-id="1118745" tvg-name="Portland Trail Blazers vs Brooklyn Nets @ Dec 29 10:00 PM :NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Portland Trail Blazers vs Brooklyn Nets @ Dec 29 10:00 PM :NBA  07
+#EXTINF:-1 tvg-id="1118745" tvg-name=":NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  07
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118745.m3u8
-#EXTINF:-1 tvg-id="1118746" tvg-name="Sacramento Kings vs Philadelphia 76ers @ Dec 29 10:00 PM :NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Sacramento Kings vs Philadelphia 76ers @ Dec 29 10:00 PM :NBA  08
+#EXTINF:-1 tvg-id="1118746" tvg-name=":NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  08
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118746.m3u8
-#EXTINF:-1 tvg-id="1118747" tvg-name="Los Angeles Lakers vs Houston Rockets @ Dec 29 10:30 PM :NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Los Angeles Lakers vs Houston Rockets @ Dec 29 10:30 PM :NBA  09
+#EXTINF:-1 tvg-id="1118747" tvg-name=":NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  09
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118747.m3u8
 #EXTINF:-1 tvg-id="1118748" tvg-name=":NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  10
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118748.m3u8
