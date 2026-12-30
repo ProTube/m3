@@ -3571,7 +3571,7 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/2455418.m3u
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141382.m3u8
 #EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 9am Tulsa Shootout" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 9am Tulsa Shootout
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141417.m3u8
-#EXTINF:-1 tvg-id="1141416" tvg-name="LIVE EVENT 02 - 9pm CFFC BJJ 19" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 02 - 9pm CFFC BJJ 19
+#EXTINF:-1 tvg-id="1141416" tvg-name="LIVE EVENT 02 - 10:30am APFC: IFL 6 MUMBAI v CHENNAI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 02 - 10:30am APFC: IFL 6 MUMBAI v CHENNAI
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141416.m3u8
 #EXTINF:-1 tvg-id="1141415" tvg-name="LIVE EVENT 03 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 03 - NO EVENT
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141415.m3u8
@@ -21127,27 +21127,27 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/569230.m3u8
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/569229.m3u8
 #EXTINF:-1 tvg-id="569228" tvg-name="US┃ NBA REPLAY 17 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e66fd85bbe4e930b.png" group-title="USA┃ NBA REPLAY",US┃ NBA REPLAY 17 HD
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/569228.m3u8
-#EXTINF:-1 tvg-id="1120139" tvg-name="NHL | 01 - 7pm Blue Jackets @ Canadiens" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 01 - 7pm Blue Jackets @ Canadiens
+#EXTINF:-1 tvg-id="1120139" tvg-name="NHL | 01 - 4pm Capitals @ Islanders" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 01 - 4pm Capitals @ Islanders
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120139.m3u8
-#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 7pm Stars @ Senators" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 7pm Stars @ Senators
+#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 7pm Sabres @ Panthers" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 7pm Sabres @ Panthers
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120140.m3u8
-#EXTINF:-1 tvg-id="1120141" tvg-name="NHL | 03 - 7pm Predators @ Lightning" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 03 - 7pm Predators @ Lightning
+#EXTINF:-1 tvg-id="1120141" tvg-name="NHL | 03 - 7:30pm Oilers @ Bruins" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 03 - 7:30pm Oilers @ Bruins
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120141.m3u8
-#EXTINF:-1 tvg-id="1120142" tvg-name="NHL | 04 - 7pm Red Wings @ Rangers" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 04 - 7pm Red Wings @ Rangers
+#EXTINF:-1 tvg-id="1120142" tvg-name="NHL | 04 - 9:30pm Kraken @ Canucks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 04 - 9:30pm Kraken @ Canucks
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120142.m3u8
-#EXTINF:-1 tvg-id="1120143" tvg-name="NHL | 05 - 7pm Hurricanes @ Penguins" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 05 - 7pm Hurricanes @ Penguins
+#EXTINF:-1 tvg-id="1120143" tvg-name="NHL | 05 - 10pm Maple Leafs @ Kings" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 05 - 10pm Maple Leafs @ Kings
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120143.m3u8
-#EXTINF:-1 tvg-id="1120144" tvg-name="NHL | 06 - 8pm Golden Knights @ Blackhawks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 06 - 8pm Golden Knights @ Blackhawks
+#EXTINF:-1 tvg-id="1120144" tvg-name="NHL | 06 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 06 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120144.m3u8
-#EXTINF:-1 tvg-id="1120145" tvg-name="NHL | 07 - 8pm Sharks @ Flames" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 07 - 8pm Sharks @ Flames
+#EXTINF:-1 tvg-id="1120145" tvg-name="NHL | 07 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 07 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120145.m3u8
-#EXTINF:-1 tvg-id="1120146" tvg-name="NHL | 08 - 9pm Blues @ Avalanche" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 08 - 9pm Blues @ Avalanche
+#EXTINF:-1 tvg-id="1120146" tvg-name="NHL | 08 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 08 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120146.m3u8
-#EXTINF:-1 tvg-id="1120147" tvg-name="NHL | 09 - 9pm Devils @ Mammoth" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 09 - 9pm Devils @ Mammoth
+#EXTINF:-1 tvg-id="1120147" tvg-name="NHL | 09 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 09 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120147.m3u8
-#EXTINF:-1 tvg-id="1120148" tvg-name="NHL | 10 - 9:40pm Flyers @ Kraken" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 10 - 9:40pm Flyers @ Kraken
+#EXTINF:-1 tvg-id="1120148" tvg-name="NHL | 10 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 10 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120148.m3u8
-#EXTINF:-1 tvg-id="1120149" tvg-name="NHL | 11 - 10pm Maple Leafs @ Ducks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 11 - 10pm Maple Leafs @ Ducks
+#EXTINF:-1 tvg-id="1120149" tvg-name="NHL | 11 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 11 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120149.m3u8
 #EXTINF:-1 tvg-id="1120150" tvg-name="NHL | 12 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 12 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120150.m3u8
