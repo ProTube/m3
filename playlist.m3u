@@ -3569,9 +3569,9 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/2455419.m3u
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/2455418.m3u8
 #EXTINF:-1 tvg-id="1141382" tvg-name="☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141382.m3u8
-#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 10am Tulsa Shootout" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 10am Tulsa Shootout
+#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 11am Tulsa Shootout" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 11am Tulsa Shootout
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141417.m3u8
-#EXTINF:-1 tvg-id="1141416" tvg-name="LIVE EVENT 02 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 02 - NO EVENT
+#EXTINF:-1 tvg-id="1141416" tvg-name="LIVE EVENT 02 - 9am Hartford Snocross" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 02 - 9am Hartford Snocross
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141416.m3u8
 #EXTINF:-1 tvg-id="1141415" tvg-name="LIVE EVENT 03 - 12pm Six Kings Slam" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 03 - 12pm Six Kings Slam
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1141415.m3u8
@@ -3753,33 +3753,33 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1091523.m3u
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972846.m3u8
 #EXTINF:-1 tvg-id="1972847" tvg-name="PPV┃ TENNIS CHANNEL FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",PPV┃ TENNIS CHANNEL FHD
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972847.m3u8
-#EXTINF:-1 tvg-id="1972796" tvg-name="2027 United Cup :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",2027 United Cup :Tennis  01
+#EXTINF:-1 tvg-id="1972796" tvg-name="UNITED CUP 2027 :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",UNITED CUP 2027 :Tennis  01
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972796.m3u8
-#EXTINF:-1 tvg-id="1972797" tvg-name="2027 United Cup :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",2027 United Cup :Tennis  02
+#EXTINF:-1 tvg-id="1972797" tvg-name="UNITED CUP 2027 :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",UNITED CUP 2027 :Tennis  02
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972797.m3u8
-#EXTINF:-1 tvg-id="1972798" tvg-name="2027 United Cup :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",2027 United Cup :Tennis  03
+#EXTINF:-1 tvg-id="1972798" tvg-name="UNITED CUP 2027   :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",UNITED CUP 2027   :Tennis  03
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972798.m3u8
-#EXTINF:-1 tvg-id="1972799" tvg-name="2027 United Cup :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",2027 United Cup :Tennis  04
+#EXTINF:-1 tvg-id="1972799" tvg-name="Tennis: Hubert Hurkacz vs Jérôme Kym @ Jan 1 13:03 PM :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Hubert Hurkacz vs Jérôme Kym @ Jan 1 13:03 PM :Tennis  04
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972799.m3u8
-#EXTINF:-1 tvg-id="1972800" tvg-name="2027 United Cup :Tennis  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",2027 United Cup :Tennis  05
+#EXTINF:-1 tvg-id="1972800" tvg-name="Tennis: M Chwalinska J Zielinski vs B Bencic J Paul @ Jan 1 15:03 PM :Tennis  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: M Chwalinska J Zielinski vs B Bencic J Paul @ Jan 1 15:03 PM :Tennis  05
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972800.m3u8
-#EXTINF:-1 tvg-id="1972801" tvg-name="Brisbane International :Tennis  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Brisbane International :Tennis  06
+#EXTINF:-1 tvg-id="1972801" tvg-name="Tennis: Diane Parry vs Emma Raducanu @ Jan 2 00:30 AM :Tennis  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Diane Parry vs Emma Raducanu @ Jan 2 00:30 AM :Tennis  06
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972801.m3u8
-#EXTINF:-1 tvg-id="1972802" tvg-name=":Tennis  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  07
+#EXTINF:-1 tvg-id="1972802" tvg-name="Tennis: Arthur Fils vs Arthur Fery @ Jan 2 02:30 AM :Tennis  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Arthur Fils vs Arthur Fery @ Jan 2 02:30 AM :Tennis  07
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972802.m3u8
-#EXTINF:-1 tvg-id="1972803" tvg-name=":Tennis  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  08
+#EXTINF:-1 tvg-id="1972803" tvg-name="Tennis: Elisabetta Cocciaretto vs Clara Tauson @ Jan 2 03:00 AM :Tennis  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Elisabetta Cocciaretto vs Clara Tauson @ Jan 2 03:00 AM :Tennis  08
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972803.m3u8
-#EXTINF:-1 tvg-id="1972804" tvg-name=":Tennis  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  09
+#EXTINF:-1 tvg-id="1972804" tvg-name="Tennis: Flavio Cobolli vs Holger Rune @ Jan 2 05:00 AM :Tennis  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Flavio Cobolli vs Holger Rune @ Jan 2 05:00 AM :Tennis  09
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972804.m3u8
-#EXTINF:-1 tvg-id="1972805" tvg-name=":Tennis  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  10
+#EXTINF:-1 tvg-id="1972805" tvg-name="Tennis: Linda Noskova vs Maria Sakkari @ Jan 2 07:30 AM :Tennis  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Linda Noskova vs Maria Sakkari @ Jan 2 07:30 AM :Tennis  10
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972805.m3u8
-#EXTINF:-1 tvg-id="1972806" tvg-name=":Tennis  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  11
+#EXTINF:-1 tvg-id="1972806" tvg-name="Tennis: Jiri Lehecka vs Stefanos Tsitsipas @ Jan 2 09:30 AM :Tennis  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Jiri Lehecka vs Stefanos Tsitsipas @ Jan 2 09:30 AM :Tennis  11
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972806.m3u8
-#EXTINF:-1 tvg-id="1972807" tvg-name=":Tennis  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  12
+#EXTINF:-1 tvg-id="1972807" tvg-name="Tennis: Coco Gauff vs Yulia Putintseva @ Jan 2 10:00 AM :Tennis  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Coco Gauff vs Yulia Putintseva @ Jan 2 10:00 AM :Tennis  12
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972807.m3u8
-#EXTINF:-1 tvg-id="1972808" tvg-name=":Tennis  13" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  13
+#EXTINF:-1 tvg-id="1972808" tvg-name="Tennis: United Cup @ Jan 2 11:30 AM :Tennis  13" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: United Cup @ Jan 2 11:30 AM :Tennis  13
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972808.m3u8
-#EXTINF:-1 tvg-id="1972809" tvg-name=":Tennis  14" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  14
+#EXTINF:-1 tvg-id="1972809" tvg-name="Tennis: Ben Shelton vs Aleksandr Shevchenko @ Jan 2 12:00 PM :Tennis  14" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Tennis: Ben Shelton vs Aleksandr Shevchenko @ Jan 2 12:00 PM :Tennis  14
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972809.m3u8
 #EXTINF:-1 tvg-id="1972810" tvg-name=":Tennis  15" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  15
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1972810.m3u8
@@ -20827,7 +20827,7 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/860862.m3u8
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/860850.m3u8
 #EXTINF:-1 tvg-id="860851" tvg-name="USA┃ NFL RED ZONE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",USA┃ NFL RED ZONE HD
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/860851.m3u8
-#EXTINF:-1 tvg-id="860849" tvg-name="NFL   | 4k - SNF 8:20pm Broncos at Patriots" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL   | 4k - SNF 8:20pm Broncos at Patriots
+#EXTINF:-1 tvg-id="860849" tvg-name="NFL   | 4k - SAT 4:30pm Commanders at Jaguars" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL   | 4k - SAT 4:30pm Commanders at Jaguars
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/860849.m3u8
 #EXTINF:-1 tvg-id="860848" tvg-name="NFL  | 01 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 01 -
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/860848.m3u8
@@ -20999,23 +20999,23 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1365358.m3u
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1365359.m3u8
 #EXTINF:-1 tvg-id="1365360" tvg-name="USA┃ NBA LEAGUE PASS 15" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA LEAGUE PASS",USA┃ NBA LEAGUE PASS 15
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1365360.m3u8
-#EXTINF:-1 tvg-id="1118739" tvg-name="Charlotte Hornets vs San Antonio Spurs @ Dec 31 1:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Charlotte Hornets vs San Antonio Spurs @ Dec 31 1:00 PM :NBA  01
+#EXTINF:-1 tvg-id="1118739" tvg-name="Washington Wizards vs San Antonio Spurs @ Jan 1 5:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Washington Wizards vs San Antonio Spurs @ Jan 1 5:00 PM :NBA  01
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118739.m3u8
-#EXTINF:-1 tvg-id="1118740" tvg-name="Atlanta Hawks vs Milwaukee Bucks @ Dec 31 3:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Atlanta Hawks vs Milwaukee Bucks @ Dec 31 3:00 PM :NBA  02
+#EXTINF:-1 tvg-id="1118740" tvg-name="Detroit Pistons vs Orlando Magic @ Jan 1 7:30 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Detroit Pistons vs Orlando Magic @ Jan 1 7:30 PM :NBA  02
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118740.m3u8
-#EXTINF:-1 tvg-id="1118741" tvg-name="Cleveland Cavaliers vs LA Clippers @ Dec 31 3:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Cleveland Cavaliers vs LA Clippers @ Dec 31 3:00 PM :NBA  03
+#EXTINF:-1 tvg-id="1118741" tvg-name="Toronto Raptors vs LA Clippers @ Jan 1 7:30 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Toronto Raptors vs LA Clippers @ Jan 1 7:30 PM :NBA  03
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118741.m3u8
-#EXTINF:-1 tvg-id="1118742" tvg-name="Indiana Pacers vs Orlando Magic @ Dec 31 3:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Indiana Pacers vs Orlando Magic @ Dec 31 3:00 PM :NBA  04
+#EXTINF:-1 tvg-id="1118742" tvg-name="Milwaukee Bucks vs Philadelphia 76ers @ Jan 1 8:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Milwaukee Bucks vs Philadelphia 76ers @ Jan 1 8:00 PM :NBA  04
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118742.m3u8
-#EXTINF:-1 tvg-id="1118743" tvg-name="Minnesota Timberwolves vs Denver Nuggets @ Dec 31 4:00 PM :NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Minnesota Timberwolves vs Denver Nuggets @ Dec 31 4:00 PM :NBA  05
+#EXTINF:-1 tvg-id="1118743" tvg-name="Houston Rockets vs Dallas Mavericks  @ Jan 1 8:30 PM :NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Houston Rockets vs Dallas Mavericks  @ Jan 1 8:30 PM :NBA  05
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118743.m3u8
-#EXTINF:-1 tvg-id="1118744" tvg-name="Sacramento Kings vs Brooklyn Nets @ Dec 31 6:00 PM :NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Sacramento Kings vs Brooklyn Nets @ Dec 31 6:00 PM :NBA  06
+#EXTINF:-1 tvg-id="1118744" tvg-name="Utah Jazz vs Boston Celtics @ Jan 1 9:30 PM :NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Utah Jazz vs Boston Celtics @ Jan 1 9:30 PM :NBA  06
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118744.m3u8
-#EXTINF:-1 tvg-id="1118745" tvg-name="New Orleans Pelicans vs Los Angeles Lakers @ Dec 31 8:00 PM :NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",New Orleans Pelicans vs Los Angeles Lakers @ Dec 31 8:00 PM :NBA  07
+#EXTINF:-1 tvg-id="1118745" tvg-name=":NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  07
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118745.m3u8
-#EXTINF:-1 tvg-id="1118746" tvg-name="Oklahoma City Thunder vs Miami Heat @ Dec 31 8:00 PM :NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Oklahoma City Thunder vs Miami Heat @ Dec 31 8:00 PM :NBA  08
+#EXTINF:-1 tvg-id="1118746" tvg-name=":NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  08
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118746.m3u8
-#EXTINF:-1 tvg-id="1118747" tvg-name="Phoenix Suns vs New York Knicks @ Dec 31 9:00 PM :NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Phoenix Suns vs New York Knicks @ Dec 31 9:00 PM :NBA  09
+#EXTINF:-1 tvg-id="1118747" tvg-name=":NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  09
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118747.m3u8
 #EXTINF:-1 tvg-id="1118748" tvg-name=":NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  10
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1118748.m3u8
@@ -21129,7 +21129,7 @@ https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/569229.m3u8
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/569228.m3u8
 #EXTINF:-1 tvg-id="1120139" tvg-name="NHL | 01 - 2pm Panthers @ Predators" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 01 - 2pm Panthers @ Predators
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120139.m3u8
-#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 3pm Bruins @ Blackhawks 3pm Bruins @ Blackhawks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 3pm Bruins @ Blackhawks 3pm Bruins @ Blackhawks
+#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 3pm Bruins @ Blackhawks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 3pm Bruins @ Blackhawks
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120140.m3u8
 #EXTINF:-1 tvg-id="1120141" tvg-name="NHL | 03 - 4pm Devils @ Ducks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 03 - 4pm Devils @ Ducks
 https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/streams/1120141.m3u8
